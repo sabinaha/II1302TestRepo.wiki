@@ -14,6 +14,9 @@ Innan design av källkoden börjar är det bra att fundera på hur ansvars- och 
 
 Ansvarsfördelning skall/bör utnyttja strukturen i den valda Arkitekturen men också **passa för en kommande design av koden**
 
+![](https://github.com/sabinaha/II1302TestRepo/blob/master/wikiFiles/Ansvar1.png)
+![](https://github.com/sabinaha/II1302TestRepo/blob/master/wikiFiles/Ansvar2.png)
+
 ### Fil-beroende
 Fil (och paket) för kod är i analogi med arkitekturen (ger spårbarhet).
 
